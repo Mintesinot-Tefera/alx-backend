@@ -1,1 +1,3 @@
-#### Alx backend project
+# Alx backend project
+
+This project is created for the learning purpose of alx Software Engineering backend specialization
